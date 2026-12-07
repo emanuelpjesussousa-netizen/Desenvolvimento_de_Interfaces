@@ -122,7 +122,7 @@ Não é necessário instalar dependências ou configurar um servidor.
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/jamenson-araujo/desenvolvimento-interface-ADS.git
+git clone https://github.com/emanuelpjesussousa-netizen/desenvolvimento-interface-ADS.git
 ```
 
 2. Acesse o diretório:
@@ -176,4 +176,4 @@ Este projeto está licenciado sob a licença **CC0-1.0**. Consulte o arquivo [LI
 
 ## 👤 Autor
 
-Desenvolvido por [Jamenson Araujo](https://github.com/jamenson-araujo).
+Desenvolvido por [Emanuel](https://github.com/emanuelpjesussousa-netizen).
